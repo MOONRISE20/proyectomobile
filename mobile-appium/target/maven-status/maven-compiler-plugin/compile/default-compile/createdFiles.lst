@@ -1,0 +1,3 @@
+com\ct\mobile\config\Config.class
+com\ct\mobile\config\DesiredCapsFactory.class
+com\ct\mobile\config\MobileDriverManager.class
